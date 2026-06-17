@@ -1,0 +1,80 @@
+npm --version
+npx create-react-app app_name (not used)
+app_name - should be small case
+npm create vite@latest app_name (npm create vite@latest sastity)
+ctrl+c
+
+package.json -- pligin and dependensisce
+
+npm install bootstrap
+repositry - node_modules
+
+main.jsx
+	|
+	> App.jsx
+		|
+		>
+		Custom folder
+
+
+package.json  ->  npm install -> node_modules
+
+npm run -> to run the app.
+
+npm run dev
+
+
+lavanya@CLAYFIN-LP198:/Userdisk/D/SABB_MIB/Impartant_Lookme_alltime/Besant/React$ npm --version
+11.9.0
+lavanya@CLAYFIN-LP198:/Userdisk/D/SABB_MIB/Impartant_Lookme_alltime/Besant/React$ node --version
+v24.14.0
+
+
+lavanya@CLAYFIN-LP198:/Userdisk/D/SABB_MIB/Impartant_Lookme_alltime/Besant/React$ npm create vite@latest sastity
+
+> npx
+> "create-vite" sastity
+
+│
+◇  Select a framework:
+│  React
+│
+◇  Select a variant:
+│  JavaScript
+│
+◇  Use Vite 8 beta (Experimental)?:
+│  No
+│
+◇  Install with npm and start now?
+│  Yes
+│
+◇  Scaffolding project in /Userdisk/D/SABB_MIB/Impartant_Lookme_alltime/Besant/React/sastity...
+│
+◇  Installing dependencies with npm...
+
+
+  ➜  Local:   http://localhost:5173/
+
+  npm install react-router-dom
+
+  npm i bootstrap
+
+Redux intallation :
+  npm i redux react-redux
+Redux tool kit :
+  npm i @reduxjs/toolkit react-redux
+
+  npm install axios
+
+  ----------------------------------------------------------------------------------------------------------------------
+
+  Java class starts: june 8 2026
+
+lavanya@CLAYFIN-LP198:~$ java -version
+java version "1.8.0_162"
+Java(TM) SE Runtime Environment (build 1.8.0_162-b12)
+Java HotSpot(TM) 64-Bit Server VM (build 25.162-b12, mixed mode)
+
+lavanya@CLAYFIN-LP198:~$ javac -version
+javac 17.0.1
+
